@@ -1,0 +1,62 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Gym Tracker</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <!-- CodeMirror CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.5/codemirror.min.css">
+
+<!-- CodeMirror Theme -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.5/theme/dracula.min.css">
+
+<!-- CodeMirror JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.5/codemirror.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.5/mode/sql/sql.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.5/addon/display/autoresize.js"></script>
+
+
+<style>
+.superai-tab {
+  font-weight: 600;
+  color: #ffbb00 !important;
+  text-shadow: 0 0 10px rgba(255, 217, 0, 0.9), 0 0 20px rgba(255, 140, 0, 0.7);
+  transition: 0.3s;
+}
+.superai-tab:hover {
+  color: #fff !important;
+  text-shadow: 0 0 14px rgba(255, 230, 0, 1), 0 0 30px rgba(255, 115, 0, 1);
+  transform: scale(1.12);
+}
+</style>
+
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-light mb-4 p-2">
+  <a class="navbar-brand" href="/">GymTracker</a>
+  <div class="collapse navbar-collapse">
+    <ul class="navbar-nav me-auto">
+      <li class="nav-item"><a class="nav-link" href="/members/">Members</a></li>
+      <li class="nav-item"><a class="nav-link" href="/trainers/">Trainers</a></li>
+      <li class="nav-item"><a class="nav-link" href="/workouts/">Workouts</a></li>
+      <li class="nav-item"><a class="nav-link" href="/attendance/">Attendance</a></li>
+      <li class="nav-item"><a class="nav-link" href="/progress/">Progress</a></li>
+      <li class="nav-item"><a class="nav-link" href="/payments/">Payments</a></li>
+      <li class="nav-item"><a class="nav-link" href="/others/equipment">Other</a></li>
+      <li class="nav-item"><a class="nav-link" href="/features/">Features</a></li>
+     <li class="nav-item">
+  <a class="nav-link superai-tab" href="/superai/">✨ SQL Bot</a>
+</li>
+
+    </ul>
+    <ul class="navbar-nav">
+      <li class="nav-item"><a class="nav-link" href="/login">Login</a></li>
+    </ul>
+  </div>
+</nav>
+
+{% block content %}{% endblock %}
+
+</body>
+</html>

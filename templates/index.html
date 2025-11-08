@@ -1,0 +1,26 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="container">
+  <h2>Dashboard</h2>
+  <div class="row dashboard-stats">
+    <div class="col-md-4">
+      <div class="stat-card total-members">
+        <h3>Total Members:</h3>
+        <div class="stat-value text-primary"><strong>{{ total_members }}</strong></div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="stat-card total-trainers">
+        <h3>Total Trainers:</h3>
+        <div class="stat-value text-success"><strong>{{ total_trainers }}</strong></div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="stat-card todays-attendance">
+        <h3>Today's Attendance:</h3>
+        <div class="stat-value text-danger"><strong>{{ todays_att }}</strong></div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

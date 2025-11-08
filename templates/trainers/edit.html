@@ -1,0 +1,12 @@
+
+{% extends "layout.html" %}
+{% block content %}
+<h3>Edit Trainer</h3>
+<form method="POST">
+  <input class="form-control mb-2" name="name" value="{{ trainer.name }}">
+  <input class="form-control mb-2" name="specialization" value="{{ trainer.specialization }}">
+  <input class="form-control mb-2" name="phone" value="{{ trainer.phone }}">
+  <input class="form-control mb-2" name="email" value="{{ trainer.email }}" type="email">
+  <button class="btn btn-primary">Update</button>
+</form>
+{% endblock %}

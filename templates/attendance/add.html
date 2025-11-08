@@ -1,0 +1,12 @@
+
+{% extends "layout.html" %}
+{% block content %}
+<h3>Add Attendance</h3>
+<form method="POST">
+  <select class="form-control mb-2" name="member_id">{% for m in members %}<option value="{{ m.member_id }}">{{ m.name }}</option>{% endfor %}</select>
+  <input class="form-control mb-2" name="date" type="date">
+  <input class="form-control mb-2" name="check_in" type="time">
+  <input class="form-control mb-2" name="check_out" type="time">
+  <button class="btn btn-primary">Add</button>
+</form>
+{% endblock %}

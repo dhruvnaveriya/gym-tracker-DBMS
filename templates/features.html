@@ -1,0 +1,33 @@
+{% extends "layout.html" %}
+{% block content %}
+<h2>Features</h2>
+<form method="POST" class="mb-3">
+  <button class="btn btn-primary" name="query" value="top_members">Top 5 Active Members</button>
+  <button class="btn btn-success" name="query" value="revenue_by_type">Revenue by Membership Type</button>
+  <button class="btn btn-warning" name="query" value="expiring_members">Expiring Memberships (Next 30 Days)</button>
+  <button class="btn btn-info" name="query" value="member_workout">Members and their assigned workout exercises</button>
+
+</form>
+
+{% if result %}
+<h4>{{ title }}</h4>
+<table class="table table-bordered">
+  <thead>
+    <tr>
+      {% for key in result[0].keys() %}
+      <th>{{ key }}</th>
+      {% endfor %}
+    </tr>
+  </thead>
+  <tbody>
+    {% for row in result %}
+    <tr>
+      {% for value in row.values() %}
+      <td>{{ value }}</td>
+      {% endfor %}
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endif %}
+{% endblock %}

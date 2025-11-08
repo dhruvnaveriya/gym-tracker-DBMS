@@ -1,0 +1,14 @@
+
+{% extends "layout.html" %}
+{% block content %}
+<h3>Edit Member</h3>
+<form method="POST">
+  <div class="mb-2"><input class="form-control" name="name" value="{{ member.name }}"></div>
+  <div class="mb-2"><input class="form-control" name="age" type="number" value="{{ member.age }}"></div>
+  <div class="mb-2"><input class="form-control" name="gender" value="{{ member.gender }}"></div>
+  <div class="mb-2"><input class="form-control" name="phone" value="{{ member.phone }}"></div>
+  <div class="mb-2"><input class="form-control" name="email" value="{{ member.email }}" type="email"></div>
+  <div class="mb-2"><input class="form-control" name="membership_type" value="{{ member.membership_type }}"></div>
+  <button class="btn btn-primary">Update</button>
+</form>
+{% endblock %}

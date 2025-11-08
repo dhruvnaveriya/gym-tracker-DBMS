@@ -1,0 +1,11 @@
+
+{% extends "layout.html" %}
+{% block content %}
+<h3>Login</h3>
+<form method="POST">
+  <div class="mb-3"><input class="form-control" name="username" placeholder="username"></div>
+  <div class="mb-3"><input class="form-control" name="password" type="password" placeholder="password"></div>
+  <button class="btn btn-primary">Login</button>
+  {% if error %}<div class="mt-2 text-danger">{{ error }}</div>{% endif %}
+</form>
+{% endblock %}
